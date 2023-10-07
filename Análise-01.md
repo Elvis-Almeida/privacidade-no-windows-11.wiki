@@ -46,9 +46,13 @@ Acima tem-se os 10 destinos em que houve maior tráfego durante a análise.
 
 Detendo-se no IP que houve mais tráfego (**152.199.55.200**), tem-se os seguintes resultados após uma busca atráves da internet:
 
-* Usando o site [What is my ip](https://whatismyip.live/) obtem-se a localização (*obs: foram usadas outras ferramentas e todas elas indicam essa localização*)
+* Usando o site [What is my ip](https://whatismyip.live/) obtem-se a localização (*obs: foram usadas outras ferramentas e todas elas indicam essa localização*):
 
 ![image](https://github.com/Elvis-Almeida/privacidade-no-windows-11/assets/104470835/ad132a9a-c2de-424c-aab2-83b232ea0e1b)
 
+* Fazendo uma busca rápida no google, tem-se as seguintes informações:
 
+![image](https://github.com/Elvis-Almeida/privacidade-no-windows-11/assets/104470835/27207bdc-0840-45c0-babe-785d9708b13b)
+
+A principal informação que tem-se é que se trata de um **CDN** que é subsidiária do Yahoo, pode-se deduzir que ele esteja entregando conteúdo para o menu de notícias e interesses do windows, mas cabe uma análise mais profunda do que está sendo realmente entregue.
 
