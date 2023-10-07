@@ -56,3 +56,7 @@ Detendo-se no IP que houve mais tráfego (**152.199.55.200**), tem-se os seguint
 
 A principal informação que tem-se é que se trata de um **CDN** que é subsidiária do Yahoo, pode-se deduzir que ele esteja entregando conteúdo para o menu de notícias e interesses do windows, mas cabe uma análise mais profunda do que está sendo realmente entregue.
 
+### Quais serviços de destino Host e/ou IP
+
+
+
