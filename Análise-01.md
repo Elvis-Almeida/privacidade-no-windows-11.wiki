@@ -82,4 +82,17 @@ Então quer dizer que estamos enviando nossos dados como localização, fuso hor
 
 O que mais pode ser enviado depois da captura? Por padrão ele envia dados para terceiros, o que mais pode ser feito? São questionamentos feitos a partir da análise de que nossos dados estão vagando por aí.
 
+Temos outras notícias também:
 
+<div style="display: flex;">
+  <img src="https://github.com/Elvis-Almeida/privacidade-no-windows-11/assets/28130158/941a14ef-e906-4826-8ca2-4df71c32e3ca" style="width: 50%;" alt="Imagem 1">
+  <img src="https://github.com/Elvis-Almeida/privacidade-no-windows-11/assets/28130158/57cfbe33-16cc-4da3-b817-99444e71c53a" style="width: 50%;" alt="Imagem 2">
+</div>
+
+Alguns apelidam o Windows 11 de _Spyware_, curioso não é?!
+
+> De acordo com o AVG o spyware é definido como um tipo de malware projetado para monitorar secretamente as atividades de seu computador e roubar informações pessoais sem o seu conhecimento.
+
+A **PC Security** fez uma análise a respeito da coleta de dados no Windows 11 e alertou sobre o que ocorria na instalação do sistema. [Em declaração enviada ao Tom’s Hardware](https://www.tomshardware.com/news/windows-11-sends-user-data-to-third-party-services), o porta-voz da Microsoft disse o seguinte sobre a análise do **PC Security**:
+
+“Como acontece com qualquer sistema operacional moderno, os usuários podem esperar ver os dados fluindo para ajudá-los a permanecer seguros, atualizados e manter o sistema funcionando conforme o previsto. Estamos comprometidos com a transparência e publicamos informações regularmente sobre os dados que coletamos para capacitar os clientes a serem mais informados sobre sua privacidade”
