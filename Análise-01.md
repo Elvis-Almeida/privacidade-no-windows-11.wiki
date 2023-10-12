@@ -96,3 +96,9 @@ Alguns apelidam o Windows 11 de _Spyware_, curioso não é?!
 A **PC Security** fez uma análise a respeito da coleta de dados no Windows 11 e alertou sobre o que ocorria na instalação do sistema. [Em declaração enviada ao Tom’s Hardware](https://www.tomshardware.com/news/windows-11-sends-user-data-to-third-party-services), o porta-voz da Microsoft disse o seguinte sobre a análise do **PC Security**:
 
 > “Como acontece com qualquer sistema operacional moderno, os usuários podem esperar ver os dados fluindo para ajudá-los a permanecer seguros, atualizados e manter o sistema funcionando conforme o previsto. Estamos comprometidos com a transparência e publicamos informações regularmente sobre os dados que coletamos para capacitar os clientes a serem mais informados sobre sua privacidade”
+
+Nesse vídeo [Análise entre Windows XP e Windows 11](https://www.youtube.com/watch?v=IT4vDfA_4NI&t=85s) ele mostra a diferença entre as versões:
+
+<img src="https://github.com/Elvis-Almeida/privacidade-no-windows-11/assets/28130158/02b7a50b-4d5d-48cf-87b8-dd3c7035577a" style="width: 50%;" alt="Imagem 3">
+
+
