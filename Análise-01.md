@@ -105,3 +105,5 @@ No vídeo é possível notar que no Windows XP lançado em 2001 a coleta é baix
 
 ![Figura01-Post01](https://github.com/Elvis-Almeida/privacidade-no-windows-11/assets/28130158/408ef752-24a5-44f6-a3c9-37b7055ec2a9)
 
+Então o que se pode concluir é que a coleta não vai parar tão cedo visto que a grande maioria dos computadores possuem Windows em suas máquinas e pelo visto essa tendência não vai diminuir por enquanto, o conselho que se dá são boas práticas de segurança, uso do **VPN** por exemplo e dentre outras medidas.
+
