@@ -101,4 +101,7 @@ Nesse vídeo [Análise entre Windows XP e Windows 11](https://www.youtube.com/wa
 
 <img src="https://github.com/Elvis-Almeida/privacidade-no-windows-11/assets/28130158/02b7a50b-4d5d-48cf-87b8-dd3c7035577a" style="width: 50%;" alt="Imagem 3">
 
+No vídeo é possível notar que no Windows XP lançado em 2001 a coleta é baixa visto que era para o Windows Update, até aqui tudo bem, afinal naquela época os dados não era valiosos como eram hoje, então com a valorização dos dados, há uma procura maior pela coleta de dados. Além da valorização a riqueza que os dados trazem principalmente pelo volume absurdo deles como no gráfico abaixo:
+
+![Figura01-Post01](https://github.com/Elvis-Almeida/privacidade-no-windows-11/assets/28130158/408ef752-24a5-44f6-a3c9-37b7055ec2a9)
 
